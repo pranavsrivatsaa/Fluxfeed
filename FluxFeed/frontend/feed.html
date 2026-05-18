@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NEXORA — Your Feed</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js" defer></script>
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+
+  <!-- Background -->
+  <div class="aurora">
+    <div class="aurora-blob"></div>
+    <div class="aurora-blob"></div>
+    <div class="aurora-blob"></div>
+  </div>
+  <div id="particles-js"></div>
+
+  <!-- Custom cursor -->
+  <div class="cursor"></div>
+  <div class="cursor-ring"></div>
+
+  <!-- Navigation -->
+  <nav class="top-nav">
+    <span class="nav-logo glow-text">NEXORA</span>
+    <div class="nav-right">
+      <div class="user-chip">
+        <div class="user-avatar" id="user-avatar-initials">?</div>
+        <span id="user-chip-name">...</span>
+      </div>
+      <button class="btn-ghost accent" id="stats-btn">
+        <span>📊</span><span class="btn-label">Analytics</span>
+      </button>
+      <button class="btn-ghost" id="refresh-btn">
+        <span>↺</span><span class="btn-label">Refresh</span>
+      </button>
+      <button class="btn-ghost" id="switch-user-btn">
+        <span>⇄</span><span class="btn-label">Switch</span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Feed hero -->
+  <div class="feed-hero">
+    <h1 class="feed-greeting" id="feed-greeting">Loading your feed…</h1>
+    <div class="feed-meta">
+      <div class="cache-badge" id="cache-badge">
+        <span class="badge-dot"></span> Loading…
+      </div>
+      <span class="compute-time" id="compute-time"></span>
+    </div>
+  </div>
+
+  <!-- Topic filter tabs -->
+  <div class="filter-bar" id="filter-bar"></div>
+
+  <!-- Articles grid -->
+  <div class="articles-grid" id="articles-grid"></div>
+
+</body>
+</html>

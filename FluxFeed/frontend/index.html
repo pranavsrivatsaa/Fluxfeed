@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NEXORA — Where Information Flows Smarter</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js" defer></script>
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+
+  <!-- Background -->
+  <div class="aurora">
+    <div class="aurora-blob"></div>
+    <div class="aurora-blob"></div>
+    <div class="aurora-blob"></div>
+  </div>
+  <div id="particles-js"></div>
+
+  <!-- Custom cursor -->
+  <div class="cursor"></div>
+  <div class="cursor-ring"></div>
+
+  <!-- Landing content -->
+  <main class="landing-wrap">
+    <div class="landing-inner">
+
+      <span class="hero-eyebrow">
+        <span class="eyebrow-dot"></span>
+        Powered by Lookup Tables &amp; LRU Cache
+      </span>
+
+      <h1 class="hero-title glow-text">NEXORA</h1>
+
+      <p class="hero-sub">
+        Where information flows smarter.<br>
+        A personalized news feed driven by intelligent caching.
+      </p>
+
+      <div class="form-card">
+
+        <label class="field-label" for="username">Your Name</label>
+        <input
+          class="text-input"
+          type="text"
+          id="username"
+          placeholder="e.g. Alex Chen"
+          autocomplete="off"
+          spellcheck="false"
+          maxlength="40"
+        >
+
+        <p class="field-label" style="margin-bottom:1rem">Pick your interests</p>
+        <div class="pills">
+          <button class="pill" data-topic="sports">
+            <span>⚽</span><span>Sports</span>
+          </button>
+          <button class="pill" data-topic="technology">
+            <span>💻</span><span>Technology</span>
+          </button>
+          <button class="pill" data-topic="finance">
+            <span>📈</span><span>Finance</span>
+          </button>
+          <button class="pill" data-topic="health">
+            <span>🏥</span><span>Health</span>
+          </button>
+          <button class="pill" data-topic="science">
+            <span>🔬</span><span>Science</span>
+          </button>
+        </div>
+
+        <button class="btn-primary" id="get-feed-btn">
+          Launch My Feed &nbsp;→
+        </button>
+
+      </div>
+    </div>
+  </main>
+
+</body>
+</html>
